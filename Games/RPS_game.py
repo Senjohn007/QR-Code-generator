@@ -41,6 +41,7 @@ def play_game():
 
         should_continue = input("Do you want to continue(y/n):").lower()
         if should_continue == 'n':
+            print("Thank you for playing")
             break 
      
 play_game()           

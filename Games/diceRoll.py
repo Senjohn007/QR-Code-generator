@@ -15,6 +15,4 @@ while True:
         break 
     else:
         print("Invalid input. Please enter 'y' or 'n'.")
-
-
         #if user enters 'n', exit the loop
